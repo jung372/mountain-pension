@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 직접 수정하지 마세요.
-// 생성일시: 2026-12-11 18:39 (KST)
+// 생성일시: 2026-12-13 16:58 (KST)
 var ONBID_DATA = {
-  "updatedAt": "2026-12-11 18:39 (KST)",
+  "updatedAt": "2026-12-13 16:58 (KST)",
   "totalCount": 246,
   "items": [
     {
@@ -6921,7 +6921,7 @@ var ONBID_DATA = {
       "usbdCnt": 2,
       "bidBgDt": "202611301500",
       "bidEdDt": "202612111600",
-      "status": "입찰중",
+      "status": "종료",
       "pbctNo": "6303143",
       "pbctNsq": "1",
       "prptDivNm": "기타일반재산",
